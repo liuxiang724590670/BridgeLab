@@ -1,4 +1,11 @@
-﻿BridgeLab 1.0.0 ｜ Windows x64 教学试用版 ｜ 安装程序 R2
+﻿BridgeLab 1.0.0 ｜ Windows x64 教学试用版 ｜ 安装程序 R3
+简体中文 / English · Scroll down for the English guide.
+
+界面语言
+软件首次启动默认显示简体中文。点击主窗口右上角常驻的“中文 / English”菜单，
+选择简体中文或 English。软件会记住选择。安装和卸载向导右上角的“语言 / Language”
+只控制向导文字。切换界面语言不会更改模型、单位、荷载或计算结果。
+工程名、用户输入和导入的数据名称保留原文。求解器日志及部分专业提示可能仍显示原文。
 
 一、安装和启动
 适用于 Windows 10 / 11 x64，需支持三维显示的显卡驱动和 .NET Framework 4.8。
@@ -23,7 +30,7 @@
 
 二、第一次试算
 打开“项目 → 已算时程示例”，等候任务恢复，在“分析与任务”中选中已完成任务，
-点击“查看选中结果”进入云图。选指定时刻和 Y 方向即可播放。
+点击“查看选中结果”进入云图。选“指定时刻／动画”和 Y 方向即可播放。
 在“结果 → 易损性 / 可靠度”中加入全部，选节点位移、Y 方向、节点编号 6，
 点“提取峰值”。三条示例的峰值按大小排列约为 2.852、6.190、15.141 mm。
 建立新模型可从“项目 → 简支梁示例”开始。详细操作见安装目录 docs 下的使用指南。
@@ -42,3 +49,78 @@
 本版供课题组内部科研教学试用，未提供商业分发授权。请保留安装目录 ThirdParty
 中的第三方声明、源码索引和许可文件。Qt 及 Python 绑定对应版本的上游源码位于
 ThirdParty\Qt-source。转交他人前请核对适用许可和相应源码提供要求。
+
+
+BridgeLab 1.0.0 | Windows x64 Teaching Edition | Setup R3
+
+Interface language
+BridgeLab starts in Simplified Chinese by default. Open the 中文 / English menu
+at the top right of the main window and select English. The menu stays available
+in both languages. BridgeLab remembers your choice. The 语言 / Language menu in
+the installer and uninstaller controls only the wizard.
+
+Switching languages leaves the model, units, loads and results unchanged.
+Project names, user input and imported names retain their original text.
+Solver logs and some specialist messages may remain in their original language.
+
+1. Install and launch
+Use Windows 10 or 11 x64 with .NET Framework 4.8 and a graphics driver that
+supports 3D rendering. Allow at least 2 GB on the installation drive and extra
+space for results. Setup includes Python and OpenSeesPy, works offline and
+installs for the current user without changing the system PATH. The installer
+is unsigned. Verify its source and SHA-256 checksum and follow your institution's
+software installation requirements.
+
+Enter a new installation folder or click Browse to select its parent. Choosing
+D:\Apps creates D:\Apps\BridgeLab-Teaching. Setup unpacks on the chosen drive
+and prefers a non-system local drive with sufficient space.
+
+The default workspace in this example is D:\Apps\BridgeLab-Data. Uncheck
+“Follow installation location” to use an existing workspace or another drive,
+such as E:\BridgeProjects. Use separate local folders that you can write to.
+Neither may contain the other. Avoid drive roots, network paths, directory
+links and folders open to all users.
+
+Upgrading from an earlier release
+Save your projects, close BridgeLab and stop solver jobs. Remove the previous
+version under Windows Settings → Apps before installing R3. To reuse the
+original workspace, browse to %LOCALAPPDATA%\BridgeLab\UserData or the custom
+folder chosen previously. To change drives, copy the old workspace contents
+to the new one before first launch. Keep the originals until you have checked
+your projects and results. Setup does not migrate files. You may need to
+reselect task folders or relink results saved with absolute paths.
+
+Start BridgeLab from the Start menu entry “BridgeLab 教学版” or the optional
+desktop shortcut.
+
+2. Try the example
+Open Project → Solved Example (项目 → 已算时程示例). Wait for the tasks to load.
+In Analysis and Tasks (分析与任务), select a completed task and click View results
+(查看选中结果). Choose Time / animation and the Y direction, then press Play.
+
+Under Results → Fragility / Reliability (结果 → 易损性 / 可靠度), click Add all.
+Select nodal displacement, direction Y and node 6. Click Extract peaks. The
+three peaks in ascending order should be about 2.852, 6.190 and 15.141 mm.
+To edit a model, start with Project → Beam Example (项目 → 简支梁示例).
+See the docs folder for the detailed Chinese guide. The example and its
+parameters are for teaching only. Save your projects in a separate folder.
+
+3. Data, logs and removal
+BridgeLab.data-path.txt in the installation folder identifies the workspace.
+On first launch, BridgeLab copies the teaching example into examples. Existing
+copies are preserved. The default task folder is runs. Startup logs are in
+.cache\logs. Temporary files and plot caches also use the workspace. Windows
+shortcuts and settings may still use a little space on the system drive.
+
+If you choose another task folder, results go there. When moving a project,
+keep its project file, companion .analysis-session.json file and associated
+task folders together. Keep personal data outside the installation folder.
+Save and close BridgeLab before removing “BridgeLab 教学版” under Windows
+Settings → Apps. Removal preserves the workspace and separately saved projects.
+
+4. Terms of use
+This edition is for internal research and teaching trials. It grants no
+commercial distribution rights. Keep the third-party notices, source index
+and licenses under ThirdParty. Corresponding upstream sources for Qt and its
+Python bindings are in ThirdParty\Qt-source. Check the applicable licenses
+and source distribution requirements before sharing.
